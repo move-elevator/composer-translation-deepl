@@ -35,7 +35,7 @@ A lightweight Composer package that automatically completes missing translations
 
 ### Prerequisites
 
-- PHP 8.1 or higher
+- PHP 8.3 or higher
 - DeepL API key ([Get one for free](https://www.deepl.com/pro-api))
 
 ### Composer
