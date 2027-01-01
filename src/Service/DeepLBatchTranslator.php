@@ -23,7 +23,7 @@ use DeepL\{DeepLException, Translator};
  */
 class DeepLBatchTranslator
 {
-    private const BATCH_SIZE = 50;
+    private const int BATCH_SIZE = 50;
 
     private readonly Translator $translator;
 
