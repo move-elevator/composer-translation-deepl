@@ -24,9 +24,9 @@ use Symfony\Component\Console\Application as BaseApplication;
  */
 class Application extends BaseApplication
 {
-    private const NAME = 'Composer Translation DeepL Autofill';
+    private const string NAME = 'Composer Translation DeepL Autofill';
 
-    private const VERSION = '0.1.0';
+    private const string VERSION = '0.1.0';
 
     public function __construct()
     {

@@ -21,7 +21,7 @@ return RectorConfig::configure()
     ->withSkip([
         __DIR__.'/tests/vendor',
     ])
-    ->withPhpSets(php81: true)
+    ->withPhpSets(php83: true)
     ->withPreparedSets(
         codeQuality: true,
         codingStyle: true,
